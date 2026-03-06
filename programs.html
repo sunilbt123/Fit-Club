@@ -1,7 +1,10 @@
 <!DOCTYPE html>
 <html>
 <head>
+
 <title>Programs - FitClub Gym</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <style>
 
@@ -16,20 +19,54 @@ font-family:Arial;
 background:#111;
 color:white;
 text-align:center;
-padding:80px 20px;
+padding:100px 20px 40px;
 }
+
+/* Header */
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:black;
+z-index:1000;
+}
+
+.logo{
+color:#00ff88;
+font-size:22px;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-size:15px;
+}
+
+nav a:hover{
+color:#00ff88;
+}
+
+/* Title */
 
 h1{
 color:#00ff88;
 margin-bottom:40px;
 }
 
-/* Grid layout */
+/* Programs Grid */
 
 .programs{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:30px;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
 max-width:1100px;
 margin:auto;
 }
@@ -41,11 +78,12 @@ background:#1a1a1a;
 border-radius:12px;
 overflow:hidden;
 transition:0.3s;
+box-shadow:0 5px 15px rgba(0,0,0,0.4);
 }
 
 .card:hover{
-transform:translateY(-10px);
-box-shadow:0 10px 25px rgba(0,0,0,0.6);
+transform:translateY(-8px);
+box-shadow:0 15px 30px rgba(0,0,0,0.6);
 }
 
 /* Image */
@@ -54,55 +92,60 @@ box-shadow:0 10px 25px rgba(0,0,0,0.6);
 width:100%;
 height:180px;
 object-fit:cover;
+display:block;
 }
 
 /* Content */
 
 .content{
-padding:20px;
+padding:18px;
 }
 
 .content h3{
-margin-bottom:10px;
+margin-bottom:8px;
 color:#00ff88;
+}
+
+.content p{
+font-size:14px;
+line-height:1.4;
 }
 
 .price{
 margin-top:10px;
 font-weight:bold;
+color:#fff;
 }
-header{
-position:fixed;
-top:0;
-width:100%;
-padding:20px 8%;
-display:flex;
-justify-content:space-between;
-background:black;
+
+/* Mobile Navigation */
+
+@media(max-width:600px){
+
+nav a{
+margin-left:12px;
+font-size:14px;
 }
 
 .logo{
-color:#00ff88;
-font-size:22px;
+font-size:18px;
 }
 
-nav a{
-color:white;
-margin-left:20px;
-text-decoration:none;
 }
 
 </style>
 </head>
 
 <body>
+
 <header>
+
 <div class="logo">FitClub Gym</div>
 
 <nav>
 <a href="index.html">Home</a>
 <a href="contact.html">Contact</a>
 </nav>
+
 </header>
 
 <h1>Gym Programs</h1>
@@ -110,7 +153,7 @@ text-decoration:none;
 <div class="programs">
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61">
+<img loading="lazy" src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=800">
 <div class="content">
 <h3>Weight Training</h3>
 <p>Build muscle and strength using professional gym equipment.</p>
@@ -119,7 +162,7 @@ text-decoration:none;
 </div>
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1518611012118-696072aa579a">
+<img loading="lazy" src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800">
 <div class="content">
 <h3>Cardio Training</h3>
 <p>Treadmill, cycling and cardio workouts for fat loss.</p>
@@ -128,7 +171,7 @@ text-decoration:none;
 </div>
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e">
+<img loading="lazy" src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=800">
 <div class="content">
 <h3>Personal Trainer</h3>
 <p>One-on-one training for faster results.</p>
@@ -137,7 +180,7 @@ text-decoration:none;
 </div>
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1552196563-55cd4e45efb3">
+<img loading="lazy" src="https://images.unsplash.com/photo-1552196563-55cd4e45efb3?w=800">
 <div class="content">
 <h3>Yoga Classes</h3>
 <p>Improve flexibility, posture and mental focus.</p>
@@ -146,7 +189,7 @@ text-decoration:none;
 </div>
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1594737625785-a6cbdabd333c">
+<img loading="lazy" src="https://images.unsplash.com/photo-1594737625785-a6cbdabd333c?w=800">
 <div class="content">
 <h3>CrossFit Training</h3>
 <p>High intensity functional workouts.</p>
